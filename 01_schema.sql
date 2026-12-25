@@ -43,7 +43,7 @@ CREATE TABLE client(
     id_client INT AUTO_INCREMENT PRIMARY KEY,
     nom VARCHAR(50) NOT NULL,
     email VARCHAR(150) NOT NULL UNIQUE,
-    code_postal INT NOT NULL
+    code_postal VARCHAR(10) NOT NULL --choix du format VACHER car je peux mettre 01.
 );
 -- tables de liaison
 CREATE TABLE comprend(
